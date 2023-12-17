@@ -1,5 +1,5 @@
 import os
-from shentools import *
+from utils.shentools import *
 
 def create_config():
     print_message('开始初始化配置文件...')
